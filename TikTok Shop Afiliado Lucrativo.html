@@ -1,0 +1,2233 @@
+<!DOCTYPE html>
+<!-- saved from url=(0063)file:///Users/pedrospinetti/Downloads/tiktok-shop-afiliado.html -->
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Shop Afiliado Lucrativo</title>
+<link href="./TikTok Shop Afiliado Lucrativo_files/css2" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --deep: #111111;
+    --card: #161616;
+    --pink: #ff2d6b;
+    --pink-light: #ff6b9d;
+    --pink-pale: #ff2d6b1a;
+    --pink-glow: #ff2d6b40;
+    --white: #f5f0ee;
+    --gray: #888;
+    --border: #ffffff12;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    cursor: none;
+  }
+
+  .cursor {
+    width: 12px; height: 12px;
+    background: var(--pink);
+    border-radius: 50%;
+    position: fixed; top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9999;
+    transition: transform 0.1s ease;
+    mix-blend-mode: difference;
+  }
+  .cursor-ring {
+    width: 36px; height: 36px;
+    border: 1.5px solid var(--pink);
+    border-radius: 50%;
+    position: fixed; top: 0; left: 0;
+    pointer-events: none;
+    z-index: 9998;
+    transition: all 0.15s ease;
+    opacity: 0.5;
+  }
+
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 1000;
+    opacity: 0.35;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute; inset: 0;
+    background:
+      radial-gradient(ellipse 60% 80% at 70% 50%, #ff2d6b22 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 10% 80%, #ff2d6b11 0%, transparent 60%);
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(var(--border) 1px, transparent 1px),
+      linear-gradient(90deg, var(--border) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 100%);
+  }
+
+  .hero-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px 60px 80px 80px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .eyebrow {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .eyebrow::before {
+    content: '';
+    width: 32px; height: 1px;
+    background: var(--pink);
+  }
+
+  .hero-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(72px, 9vw, 130px);
+    line-height: 0.9;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .hero-title .accent {
+    -webkit-text-stroke: 2px var(--pink);
+    color: transparent;
+    display: block;
+  }
+
+  .hero-subtitle {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(28px, 4vw, 52px);
+    color: var(--white);
+    opacity: 0.85;
+    margin-bottom: 32px;
+    line-height: 1;
+  }
+
+  .hero-desc {
+    font-size: 16px;
+    line-height: 1.7;
+    color: #aaa;
+    max-width: 440px;
+    margin-bottom: 48px;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--pink);
+    color: var(--black);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 18px 36px;
+    border: none;
+    cursor: none;
+    text-decoration: none;
+    transition: transform 0.2s ease;
+    clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));
+    display: inline-block;
+  }
+  .btn-primary:hover { transform: scale(1.04); }
+
+  .btn-ghost {
+    color: var(--white);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    opacity: 0.6;
+    transition: opacity 0.2s;
+  }
+  .btn-ghost:hover { opacity: 1; }
+  .btn-ghost::after { content: '↓'; font-size: 16px; }
+
+  .hero-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+    padding: 80px 80px 80px 40px;
+  }
+
+  .phone-mockup { position: relative; width: 280px; }
+
+  .phone-frame {
+    width: 280px; height: 560px;
+    background: var(--card);
+    border-radius: 40px;
+    border: 2px solid var(--border);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 80px var(--pink-glow), 0 40px 80px rgba(0,0,0,0.6), inset 0 0 40px rgba(255,45,107,0.05);
+  }
+
+  .phone-screen {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, #1a0a10 0%, #0d0d0d 50%, #0a0a1a 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 24px;
+    gap: 20px;
+  }
+
+  .phone-badge {
+    background: var(--pink);
+    color: var(--black);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 13px;
+    letter-spacing: 2px;
+    padding: 6px 14px;
+    border-radius: 100px;
+  }
+
+  .phone-earnings { text-align: center; }
+  .phone-earnings .label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gray);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  .phone-earnings .amount {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    color: var(--white);
+    line-height: 1;
+  }
+  .phone-earnings .period { font-size: 13px; color: var(--pink); font-weight: 500; }
+
+  .phone-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    width: 100%;
+  }
+  .phone-stat {
+    background: #ffffff08;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px;
+    text-align: center;
+  }
+  .phone-stat .s-val {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: var(--pink);
+    line-height: 1;
+  }
+  .phone-stat .s-lbl { font-size: 10px; color: var(--gray); margin-top: 2px; }
+
+  .phone-bar {
+    width: 100%;
+    height: 4px;
+    background: #ffffff10;
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .phone-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--pink), var(--pink-light));
+    border-radius: 4px;
+    animation: barGrow 2s ease-out infinite alternate;
+  }
+  @keyframes barGrow { from { width: 45%; } to { width: 78%; } }
+
+  .phone-notch {
+    position: absolute;
+    top: 16px; left: 50%;
+    transform: translateX(-50%);
+    width: 100px; height: 28px;
+    background: var(--black);
+    border-radius: 20px;
+    z-index: 10;
+  }
+
+  .floating-tag {
+    position: absolute;
+    background: var(--card);
+    border: 1px solid var(--pink);
+    border-radius: 12px;
+    padding: 10px 16px;
+    font-size: 12px;
+    color: var(--white);
+    font-family: 'Space Mono', monospace;
+    box-shadow: 0 8px 32px rgba(255,45,107,0.2);
+    animation: floatTag 3s ease-in-out infinite alternate;
+  }
+  .floating-tag.tag1 { top: 60px; right: -60px; animation-delay: 0s; }
+  .floating-tag.tag2 { bottom: 100px; left: -70px; animation-delay: 1.5s; }
+  .floating-tag .tag-icon { color: var(--pink); margin-right: 6px; }
+
+  @keyframes floatTag {
+    from { transform: translateY(0px) rotate(-1deg); }
+    to { transform: translateY(-10px) rotate(1deg); }
+  }
+
+  /* ── MARQUEE ── */
+  .numbers-strip {
+    background: var(--pink);
+    padding: 20px 0;
+    overflow: hidden;
+  }
+  .marquee {
+    display: flex;
+    animation: marquee 20s linear infinite;
+    white-space: nowrap;
+  }
+  .marquee-item {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 3px;
+    color: var(--black);
+    padding: 0 40px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .marquee-item::after { content: '★'; font-size: 14px; opacity: 0.5; }
+  @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+  /* ── GLOBAL SECTION STYLES ── */
+  .section-wrap {
+    padding: 100px 80px;
+    max-width: 1300px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .section-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(48px, 6vw, 80px);
+    line-height: 0.95;
+    margin-bottom: 24px;
+  }
+
+  .section-desc {
+    font-size: 16px;
+    color: #888;
+    line-height: 1.7;
+    max-width: 640px;
+    margin-bottom: 48px;
+  }
+
+  /* ── PROSE TEXT ── */
+  .prose {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #aaa;
+    max-width: 820px;
+  }
+  .prose p { margin-bottom: 18px; }
+  .prose strong { color: var(--white); font-weight: 600; }
+
+  .prose-wide {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #aaa;
+  }
+  .prose-wide p { margin-bottom: 18px; }
+  .prose-wide strong { color: var(--white); font-weight: 600; }
+
+  /* ── PREFÁCIO ── */
+  .prefacio-section {
+    background: var(--deep);
+    padding: 100px 80px;
+  }
+  .prefacio-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 80px;
+    align-items: start;
+  }
+  .prefacio-label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 80px;
+    color: var(--pink);
+    line-height: 0.9;
+    opacity: 0.15;
+    position: sticky;
+    top: 40px;
+  }
+
+  /* ── CHAPTER HEADER ── */
+  .chapter-header {
+    padding: 80px 80px 40px;
+    max-width: 1300px;
+    margin: 0 auto;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-end;
+    gap: 40px;
+  }
+  .ch-big-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 160px;
+    color: var(--pink);
+    opacity: 0.08;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+  .ch-header-text {}
+  .ch-header-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 4px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .ch-header-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(40px, 5vw, 72px);
+    line-height: 0.95;
+    color: var(--white);
+  }
+
+  /* ── METHODS ── */
+  .methods-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    margin-top: 48px;
+  }
+
+  .method-card {
+    background: var(--deep);
+    padding: 56px 48px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s ease;
+  }
+  .method-card:hover { background: #181818; }
+  .method-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--pink);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+  .method-card:hover::before { transform: scaleX(1); }
+  .method-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 96px;
+    color: var(--pink);
+    opacity: 0.08;
+    line-height: 1;
+    position: absolute;
+    top: 20px; right: 32px;
+  }
+  .method-icon { font-size: 32px; margin-bottom: 20px; }
+  .method-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 36px;
+    color: var(--white);
+    margin-bottom: 16px;
+    letter-spacing: 1px;
+  }
+  .method-desc {
+    font-size: 15px;
+    color: #888;
+    line-height: 1.7;
+    margin-bottom: 28px;
+  }
+  .method-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: var(--pink);
+    border: 1px solid var(--pink-glow);
+    background: var(--pink-pale);
+    padding: 6px 12px;
+    border-radius: 4px;
+  }
+
+  /* ── COMPARISON TABLE ── */
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 48px;
+    font-size: 14px;
+  }
+  .compare-table th {
+    background: var(--pink);
+    color: var(--black);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    letter-spacing: 1px;
+    padding: 16px 24px;
+    text-align: left;
+  }
+  .compare-table th:first-child { background: #1a1a1a; color: var(--gray); font-size: 12px; font-family: 'Space Mono', monospace; }
+  .compare-table td {
+    padding: 14px 24px;
+    border-bottom: 1px solid var(--border);
+    color: #bbb;
+    line-height: 1.5;
+  }
+  .compare-table tr:hover td { background: #ffffff04; }
+  .compare-table td:first-child {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--gray);
+    letter-spacing: 1px;
+  }
+
+  /* ── HIGHLIGHT BOX ── */
+  .highlight-box {
+    background: var(--pink-pale);
+    border: 1px solid var(--pink-glow);
+    border-left: 4px solid var(--pink);
+    padding: 28px 32px;
+    margin: 32px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .highlight-box .hb-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .highlight-box .hb-content {
+    font-size: 14px;
+    color: var(--white);
+    line-height: 1.75;
+  }
+  .highlight-box .hb-content strong { color: var(--pink); }
+
+  /* ── WARNING BOX ── */
+  .warning-box {
+    background: #1a0a00;
+    border: 1px solid #ff6b2b40;
+    border-left: 4px solid #ff6b2b;
+    padding: 24px 32px;
+    margin: 32px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .warning-box .wb-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #ff6b2b;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .warning-box .wb-content {
+    font-size: 14px;
+    color: #cc9966;
+    line-height: 1.7;
+  }
+
+  /* ── TIPS BOX ── */
+  .tip-box {
+    background: #0a1a10;
+    border: 1px solid #2bff6b40;
+    border-left: 4px solid #2bff6b;
+    padding: 24px 32px;
+    margin: 32px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .tip-box .tb-label {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #2bff6b;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .tip-box .tb-content {
+    font-size: 14px;
+    color: #66cc88;
+    line-height: 1.7;
+  }
+
+  /* ── STRATEGY CARD ── */
+  .strategy-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 36px 40px;
+    margin: 24px 0;
+    position: relative;
+    overflow: hidden;
+    transition: border-color 0.3s;
+  }
+  .strategy-card:hover { border-color: var(--pink-glow); }
+  .strategy-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--pink), transparent);
+  }
+  .strategy-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    color: var(--white);
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .strategy-title .s-badge {
+    background: var(--pink);
+    color: var(--black);
+    font-size: 11px;
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 2px;
+    padding: 4px 10px;
+    border-radius: 2px;
+    font-weight: 700;
+  }
+  .strategy-body {
+    font-size: 15px;
+    color: #999;
+    line-height: 1.75;
+  }
+  .strategy-body strong { color: var(--white); }
+  .strategy-body ul { padding-left: 20px; margin: 12px 0; }
+  .strategy-body li { margin-bottom: 8px; }
+
+  /* ── NUMBERED LIST ── */
+  .num-list {
+    counter-reset: item;
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+  }
+  .num-list li {
+    counter-increment: item;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .num-list li::before {
+    content: counter(item, decimal-leading-zero);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    color: var(--pink);
+    opacity: 0.5;
+    min-width: 40px;
+    line-height: 1;
+  }
+  .num-list li .nl-body {}
+  .num-list li .nl-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--white);
+    margin-bottom: 6px;
+  }
+  .num-list li .nl-text {
+    font-size: 14px;
+    color: var(--gray);
+    line-height: 1.65;
+  }
+
+  /* ── SCRIPT BOX ── */
+  .script-box {
+    background: #0d0d0d;
+    border: 1px solid #333;
+    padding: 32px 36px;
+    margin: 28px 0;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #ccc;
+    position: relative;
+  }
+  .script-box::before {
+    content: attr(data-label);
+    position: absolute;
+    top: -1px; left: 0;
+    background: var(--pink);
+    color: var(--black);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    padding: 4px 14px;
+    text-transform: uppercase;
+  }
+  .script-box .sc-time { color: var(--pink); font-weight: 700; }
+  .script-box .sc-action { color: #fff; }
+  .script-box .sc-note { color: #666; font-style: italic; }
+
+  /* ── CATEGORIES ── */
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-top: 48px;
+  }
+  .cat-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px 24px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+  .cat-card:hover {
+    border-color: var(--pink-glow);
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(255,45,107,0.1);
+  }
+  .cat-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--pink), transparent);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .cat-card:hover::after { opacity: 1; }
+  .cat-emoji { font-size: 28px; margin-bottom: 14px; }
+  .cat-name { font-family: 'Bebas Neue', sans-serif; font-size: 20px; color: var(--white); margin-bottom: 8px; }
+  .cat-comm { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--pink); letter-spacing: 1px; }
+  .cat-desc { font-size: 12px; color: var(--gray); margin-top: 8px; line-height: 1.5; }
+
+  /* ── DATA TABLE ── */
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0;
+    font-size: 14px;
+  }
+  .data-table th {
+    background: #1a1a1a;
+    color: var(--pink);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--pink-glow);
+  }
+  .data-table td {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    color: #bbb;
+    line-height: 1.5;
+    vertical-align: top;
+  }
+  .data-table tr:hover td { background: #ffffff04; }
+  .data-table td:first-child { color: var(--white); font-weight: 500; }
+
+  /* ── ROADMAP ── */
+  .roadmap-section {
+    background: var(--deep);
+    padding: 100px 0;
+  }
+  .roadmap-inner {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 80px;
+  }
+  .roadmap {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    margin-top: 64px;
+    position: relative;
+  }
+  .roadmap::before {
+    content: '';
+    position: absolute;
+    top: 48px; left: 48px; right: 48px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--pink), var(--pink-light), var(--pink), var(--pink-light));
+    opacity: 0.3;
+  }
+  .roadmap-phase {
+    padding: 40px 32px;
+    border-left: 1px solid var(--border);
+    position: relative;
+  }
+  .roadmap-phase:first-child { border-left: none; }
+  .phase-dot {
+    width: 16px; height: 16px;
+    background: var(--pink);
+    border-radius: 50%;
+    margin-bottom: 24px;
+    position: relative;
+    box-shadow: 0 0 16px var(--pink-glow);
+  }
+  .phase-dot::after {
+    content: '';
+    position: absolute; inset: -4px;
+    border-radius: 50%;
+    border: 1px solid var(--pink);
+    opacity: 0.3;
+  }
+  .phase-period {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    color: var(--pink);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .phase-target {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    color: var(--white);
+    line-height: 1;
+    margin-bottom: 12px;
+  }
+  .phase-label { font-size: 13px; color: var(--gray); line-height: 1.6; }
+
+  /* ── THIRDS ── */
+  .thirds-section {
+    background: var(--pink);
+    padding: 100px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .thirds-section::before {
+    content: 'R$';
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 400px;
+    color: rgba(0,0,0,0.06);
+    position: absolute;
+    right: -40px; top: -80px;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .thirds-inner { max-width: 1300px; margin: 0 auto; }
+  .thirds-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(52px, 7vw, 96px);
+    color: var(--black);
+    line-height: 0.9;
+    margin-bottom: 64px;
+  }
+  .thirds-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: rgba(0,0,0,0.15);
+  }
+  .third-block {
+    background: rgba(0,0,0,0.08);
+    padding: 48px 40px;
+    text-align: center;
+    transition: background 0.3s;
+  }
+  .third-block:hover { background: rgba(0,0,0,0.15); }
+  .third-pct {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 96px;
+    color: var(--black);
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .third-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--black);
+    margin-bottom: 12px;
+    opacity: 0.85;
+  }
+  .third-desc { font-size: 14px; color: rgba(0,0,0,0.6); line-height: 1.6; }
+
+  /* ── PROMOTE SECTION ── */
+  .promote-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-top: 32px;
+  }
+  .promote-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 32px;
+    transition: all 0.3s;
+  }
+  .promote-card:hover { border-color: var(--pink-glow); }
+  .promote-card .pc-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+  .promote-card .pc-text { font-size: 14px; color: var(--gray); line-height: 1.65; }
+  .promote-card .pc-text strong { color: var(--white); }
+
+  /* ── FUNNEL TABLE ── */
+  .funnel-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0;
+  }
+  .funnel-table th {
+    background: var(--pink);
+    color: var(--black);
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 16px;
+    letter-spacing: 1px;
+    padding: 14px 24px;
+    text-align: left;
+  }
+  .funnel-table td {
+    padding: 16px 24px;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: #bbb;
+    line-height: 1.6;
+    vertical-align: top;
+  }
+  .funnel-table tr:hover td { background: #ffffff04; }
+  .funnel-table td:first-child {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    color: var(--pink);
+    white-space: nowrap;
+  }
+
+  /* ── CHECKLIST ── */
+  .checklist {
+    list-style: none;
+    padding: 0;
+    margin: 28px 0;
+  }
+  .checklist li {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .checklist li .cl-check {
+    width: 28px; height: 28px;
+    border: 2px solid var(--pink);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 14px;
+    color: var(--pink);
+  }
+  .checklist li .cl-body {}
+  .checklist li .cl-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px;
+    color: var(--white);
+    margin-bottom: 4px;
+  }
+  .checklist li .cl-text { font-size: 14px; color: var(--gray); line-height: 1.6; }
+
+  /* ── PILLAR GRID ── */
+  .pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    background: var(--border);
+    margin: 32px 0;
+  }
+  .pillar-block {
+    background: var(--deep);
+    padding: 36px 32px;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.3s;
+  }
+  .pillar-block:hover { background: #1a1a1a; }
+  .pillar-block::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--pink);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.3s;
+  }
+  .pillar-block:hover::before { transform: scaleX(1); }
+  .pillar-icon { font-size: 28px; margin-bottom: 16px; }
+  .pillar-title {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: var(--white);
+    margin-bottom: 12px;
+  }
+  .pillar-text { font-size: 14px; color: var(--gray); line-height: 1.65; }
+
+  /* ── HOOK GRID ── */
+  .hook-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 28px 0;
+  }
+  .hook-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 28px;
+    transition: all 0.3s;
+  }
+  .hook-card:hover { border-color: var(--pink-glow); }
+  .hook-type {
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: var(--pink);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .hook-title { font-family: 'Bebas Neue', sans-serif; font-size: 22px; color: var(--white); margin-bottom: 10px; }
+  .hook-text { font-size: 13px; color: var(--gray); line-height: 1.6; }
+  .hook-example {
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--pink-light);
+    margin-top: 10px;
+    font-style: italic;
+    padding: 8px 12px;
+    background: var(--pink-pale);
+    border-left: 2px solid var(--pink);
+  }
+
+  /* ── VISUAL STRUCTURE TABLE ── */
+  .vstruct-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 28px 0;
+    font-size: 14px;
+  }
+  .vstruct-table th {
+    background: #1a1a1a;
+    color: var(--pink);
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 20px;
+    text-align: left;
+  }
+  .vstruct-table td {
+    padding: 14px 20px;
+    border-bottom: 1px solid var(--border);
+    color: #ccc;
+    line-height: 1.5;
+  }
+  .vstruct-table tr:hover td { background: #ffffff04; }
+  .vstruct-table td:first-child {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    color: var(--pink);
+    white-space: nowrap;
+  }
+  .vstruct-table td:nth-child(2) { color: var(--white); font-weight: 500; }
+
+  /* ── CONCLUSION ── */
+  .conclusion-section {
+    background: var(--deep);
+    padding: 100px 80px;
+    position: relative;
+    overflow: hidden;
+  }
+  .conclusion-section::before {
+    content: 'GO';
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 500px;
+    color: var(--pink);
+    opacity: 0.03;
+    position: absolute;
+    right: -60px; top: -100px;
+    line-height: 1;
+    pointer-events: none;
+  }
+  .conclusion-inner { max-width: 1300px; margin: 0 auto; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--black);
+    border-top: 1px solid var(--border);
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  .footer-brand { font-family: 'Bebas Neue', sans-serif; font-size: 32px; color: var(--white); }
+  .footer-brand span { color: var(--pink); }
+  .footer-tagline { font-family: 'Space Mono', monospace; font-size: 11px; color: var(--gray); letter-spacing: 2px; text-transform: uppercase; }
+  .footer-badge { font-family: 'Space Mono', monospace; font-size: 10px; color: var(--pink); border: 1px solid var(--pink); padding: 10px 20px; letter-spacing: 2px; }
+
+  /* ── DARK BG SECTION ── */
+  .dark-section { background: var(--deep); }
+
+  /* ── DIVIDER ── */
+  .section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--pink-glow), transparent);
+    margin: 0 80px;
+  }
+
+  /* ── REVEAL ANIMATION ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-right { display: none; }
+    .hero-left { padding: 60px 32px; }
+    .section-wrap { padding: 60px 32px; }
+    .methods-grid, .thirds-grid, .pillar-grid, .hook-grid, .promote-grid, .cat-grid { grid-template-columns: 1fr; }
+    .roadmap { grid-template-columns: 1fr; }
+    .roadmap::before { display: none; }
+    .roadmap-phase { border-left: none; border-top: 1px solid var(--border); }
+    .roadmap-inner { padding: 0 32px; }
+    .section-divider { margin: 0 32px; }
+    .prefacio-section { padding: 60px 32px; }
+    .prefacio-inner { grid-template-columns: 1fr; gap: 24px; }
+    .prefacio-label { font-size: 48px; position: static; }
+    .thirds-section, .conclusion-section { padding: 60px 32px; }
+    .roadmap-section { padding: 60px 0; }
+    footer { padding: 40px 32px; flex-direction: column; }
+    .chapter-header { padding: 60px 32px 32px; flex-direction: column; align-items: flex-start; gap: 0; }
+    .ch-big-num { font-size: 80px; }
+    .cat-grid { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<div class="cursor" id="cursor" style="left: 903px; top: 98px;"></div>
+<div class="cursor-ring" id="cursorRing" style="left: 891px; top: 86px;"></div>
+
+<!-- ══════════════════════════════════════
+     HERO
+════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-left reveal visible">
+    <div class="eyebrow">Guia Completo · 2024</div>
+    <h1 class="hero-title">
+      TIKTOK
+      <span class="accent">SHOP</span>
+    </h1>
+    <p class="hero-subtitle">Afiliado Lucrativo</p>
+    <p class="hero-desc">O guia completo e prático para ganhar dinheiro como criador de conteúdo na maior plataforma de social commerce do mundo. Do zero à escala: estratégias, configuração, conteúdo, edição e gestão financeira.</p>
+    <div class="hero-cta">
+      <a href="file:///Users/pedrospinetti/Downloads/tiktok-shop-afiliado.html#prefacio" class="btn-primary">Começar a Ler</a>
+      <a href="file:///Users/pedrospinetti/Downloads/tiktok-shop-afiliado.html#roadmap" class="btn-ghost">Ver resultados</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="phone-mockup">
+      <div class="phone-frame">
+        <div class="phone-notch"></div>
+        <div class="phone-screen">
+          <div class="phone-badge">TIKTOK SHOP ★</div>
+          <div class="phone-earnings">
+            <div class="label">Comissões · este mês</div>
+            <div class="amount">R$8.4K</div>
+            <div class="period">↑ +127% vs mês anterior</div>
+          </div>
+          <div class="phone-stats">
+            <div class="phone-stat"><div class="s-val">14K</div><div class="s-lbl">seguidores</div></div>
+            <div class="phone-stat"><div class="s-val">38%</div><div class="s-lbl">conversão</div></div>
+            <div class="phone-stat"><div class="s-val">2.1M</div><div class="s-lbl">visualizações</div></div>
+            <div class="phone-stat"><div class="s-val">21%</div><div class="s-lbl">comissão média</div></div>
+          </div>
+          <div style="width:100%">
+            <div style="font-size:10px;color:#666;font-family:&#39;Space Mono&#39;,monospace;letter-spacing:2px;margin-bottom:6px;">PROGRESSO DO MÊS</div>
+            <div class="phone-bar"><div class="phone-bar-fill"></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="floating-tag tag1"><span class="tag-icon">🔥</span>Produto viral</div>
+      <div class="floating-tag tag2"><span class="tag-icon">💰</span>+R$342 hoje</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MARQUEE
+════════════════════════════════════════ -->
+<div class="numbers-strip">
+  <div class="marquee">
+    <span class="marquee-item">ZERO ESTOQUE NECESSÁRIO</span>
+    <span class="marquee-item">COMISSÕES ATÉ 30%</span>
+    <span class="marquee-item">ALGORITMO DEMOCRÁTICO</span>
+    <span class="marquee-item">RENDA ESCALÁVEL</span>
+    <span class="marquee-item">AMOSTRAS GRÁTIS</span>
+    <span class="marquee-item">R$15.000/MÊS POSSÍVEL</span>
+    <span class="marquee-item">ZERO ESTOQUE NECESSÁRIO</span>
+    <span class="marquee-item">COMISSÕES ATÉ 30%</span>
+    <span class="marquee-item">ALGORITMO DEMOCRÁTICO</span>
+    <span class="marquee-item">RENDA ESCALÁVEL</span>
+    <span class="marquee-item">AMOSTRAS GRÁTIS</span>
+    <span class="marquee-item">R$15.000/MÊS POSSÍVEL</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     PREFÁCIO
+════════════════════════════════════════ -->
+<section class="prefacio-section" id="prefacio">
+  <div class="prefacio-inner">
+    <div class="prefacio-label reveal visible">PRE<br>FÁ<br>CIO</div>
+    <div class="reveal visible">
+      <div class="section-tag">Introdução</div>
+      <h2 class="section-title" style="margin-bottom:32px;">ANTES DE<br>COMEÇAR</h2>
+      <div class="prose">
+        <p>Você está segurando nas mãos — ou lendo na tela — um material que pode mudar completamente a sua relação com o dinheiro e com a internet. O TikTok Shop não é apenas uma nova aba dentro de um aplicativo de vídeos. É uma revolução silenciosa no varejo digital que está transformando criadores de conteúdo em verdadeiros empreendedores digitais, <strong>sem a necessidade de abrir empresa, ter estoque ou investir fortunas em anúncios.</strong></p>
+        <p>Este ebook foi escrito pensando em você que está começando do zero, que talvez ainda não tenha 1.000 seguidores, que não tem estúdio profissional, mas que tem determinação e disposição para aprender um modelo de negócio que já fez milhares de pessoas saírem do emprego CLT e construírem uma renda independente e escalável.</p>
+        <p>Ao longo destas páginas, você vai encontrar estratégias reais, roteiros testados, dicas de edição profissional e um plano financeiro claro para que você não apenas comece a ganhar dinheiro, mas consiga <strong>escalar essa operação ao ponto de transformá-la em um negócio sólido e perene.</strong></p>
+        <p>Não existe fórmula mágica. Existe método. E o método você vai encontrar aqui, passo a passo, sem enrolação.</p>
+      </div>
+      <div style="margin-top:32px;">
+        <div class="highlight-box">
+          <div class="hb-label">🎯 Bora começar?</div>
+          <div class="hb-content">Este guia cobre 5 capítulos completos: <strong>Alavancagem de Seguidores → Configuração Técnica → Obtenção de Produtos e Criação de Conteúdo → Pós-Produção e Estética → Mentalidade e Gestão Financeira.</strong> Leia do início ao fim e depois execute o checklist de ação imediata.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CAPÍTULO 1
+════════════════════════════════════════ -->
+<div class="chapter-header reveal visible">
+  <div class="ch-big-num">01</div>
+  <div class="ch-header-text">
+    <div class="ch-header-tag">Capítulo 1</div>
+    <div class="ch-header-title">Estratégias de Alavancagem<br>de Seguidores</div>
+  </div>
+</div>
+
+<div class="section-wrap">
+  <div class="reveal visible">
+    <div class="prose-wide">
+      <p>Antes de começar a vender como afiliado no TikTok Shop, você precisa entender uma verdade fundamental sobre a plataforma: <strong>o algoritmo do TikTok é, de longe, o mais democrático entre todas as redes sociais.</strong> Aqui, um perfil com zero seguidores pode publicar um vídeo hoje e ter 500.000 visualizações amanhã. Isso é real e acontece todos os dias.</p>
+      <p>Entretanto, para se tornar elegível ao Programa de Afiliados do TikTok Shop no Brasil, você precisa cumprir alguns requisitos mínimos da plataforma, que incluem um número mínimo de seguidores e uma conta em conformidade com as diretrizes da comunidade. Por isso, a primeira fase da sua jornada é focada em crescimento de conta — e existem dois grandes caminhos para isso.</p>
+    </div>
+
+    <div class="section-tag" style="margin-top:56px;">Os Dois Grandes Caminhos para Crescer no TikTok</div>
+  </div>
+
+  <div class="methods-grid reveal visible">
+    <div class="method-card">
+      <div class="method-num">01</div>
+      <div class="method-icon">🎥</div>
+      <div class="method-name">Método da Autoridade (Com Rosto)</div>
+      <div class="method-desc">
+        O Método da Autoridade é o caminho clássico e, quando bem executado, é também o mais poderoso. Ele é baseado na construção de uma marca pessoal. Você aparece, você fala, você cria conexão com o público. <strong style="color:#ccc">Pessoas compram de pessoas.</strong> Quando você aparece na câmera demonstrando um produto, revisando suas funcionalidades e dando sua opinião com convicção, o gatilho de confiança dispara no espectador.
+        <br><br>
+        Este caminho exige mais coragem no início, mas traz recompensas exponenciais no longo prazo. Perfis de autoridade tendem a ter taxas de conversão superiores, pois o espectador sente que está recebendo uma indicação de um amigo, não de uma propaganda.
+      </div>
+      <div class="method-tags">
+        <span class="tag">Rosto visível</span>
+        <span class="tag">Marca pessoal</span>
+        <span class="tag">Alta conversão</span>
+        <span class="tag">Confiança máxima</span>
+      </div>
+    </div>
+    <div class="method-card">
+      <div class="method-num">02</div>
+      <div class="method-icon">🤖</div>
+      <div class="method-name">Método Dark ou de IA (Sem Rosto)</div>
+      <div class="method-desc">
+        Para quem não quer ou não pode aparecer — seja por timidez, questões de privacidade, julgamento do ambiente de trabalho ou qualquer outro motivo — o Método Dark é a alternativa que está crescendo de forma explosiva no TikTok. E a boa notícia é que ele funciona muito bem.
+        <br><br>
+        Canais anônimos são contas que não mostram o rosto do criador em nenhum momento. Em vez disso, utilizam uma combinação de recursos tecnológicos para criar vídeos altamente envolventes e virais.
+      </div>
+      <div class="method-tags">
+        <span class="tag">Sem rosto</span>
+        <span class="tag">Escalável</span>
+        <span class="tag">Voz de IA</span>
+        <span class="tag">Multi-canal</span>
+        <span class="tag">Automatizável</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pilares da Autoridade -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Como Estruturar Seu Personagem de Autoridade</div>
+    <p class="section-desc">Não se engane achando que precisa ser perfeito ou ter uma vida glamourosa. A autoridade no TikTok vem de três pilares:</p>
+  </div>
+
+  <div class="pillar-grid reveal visible">
+    <div class="pillar-block">
+      <div class="pillar-icon">📅</div>
+      <div class="pillar-title">Consistência</div>
+      <div class="pillar-text">Publique com regularidade. A constância ensina o algoritmo que você é um criador ativo e aumenta a frequência com que seus vídeos são distribuídos.</div>
+    </div>
+    <div class="pillar-block">
+      <div class="pillar-icon">🎯</div>
+      <div class="pillar-title">Especificidade</div>
+      <div class="pillar-text">Escolha um nicho e domine-o. Seja o especialista em gadgets de cozinha, em produtos de beleza vegana, em acessórios fitness ou em eletrônicos de escritório. A especialização cria autoridade genuína.</div>
+    </div>
+    <div class="pillar-block">
+      <div class="pillar-icon">💬</div>
+      <div class="pillar-title">Autenticidade</div>
+      <div class="pillar-text">Não finque. Se um produto tem defeito, diga. Se tem pontos positivos surpreendentes, exalte. O público do TikTok tem um radar apurado para a falsidade e vai embora rapidamente se sentir que você está apenas empurrando produto.</div>
+    </div>
+  </div>
+
+  <!-- Estratégia Semanal -->
+  <div class="reveal visible">
+    <div class="highlight-box">
+      <div class="hb-label">🎯 Perfil de Autoridade: Estratégia de Conteúdo Semanal</div>
+      <div class="hb-content">
+        <strong>Segunda:</strong> Unboxing ou "chegou aqui em casa" &nbsp;|&nbsp;
+        <strong>Terça:</strong> Tutorial ou demonstração de uso &nbsp;|&nbsp;
+        <strong>Quarta:</strong> Review completo com pontos positivos e negativos &nbsp;|&nbsp;
+        <strong>Quinta:</strong> Vídeo comparativo (esse produto vs. concorrente) &nbsp;|&nbsp;
+        <strong>Sexta:</strong> Resposta a comentários ou dúvidas dos seguidores &nbsp;|&nbsp;
+        <strong>Sábado:</strong> Vídeo descontraído mostrando bastidores &nbsp;|&nbsp;
+        <strong>Domingo:</strong> Repost do melhor vídeo da semana com nova CTA
+      </div>
+    </div>
+  </div>
+
+  <!-- 4 Pilares Dark -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Os 4 Pilares do Método Dark</div>
+  </div>
+
+  <ol class="num-list reveal visible">
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Voz Sintética com IA</div>
+        <div class="nl-text">Ferramentas como ElevenLabs, Murf.ai, ou a própria voz do CapCut IA criam narrações em português com entonação natural e convincente. Você escreve o roteiro, a IA fala. Resultado: vídeos narrados com profissionalismo sem abrir a boca.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Banco de Imagens e Vídeos Premium</div>
+        <div class="nl-text">Sites como Pexels, Pixabay, Videvo e o próprio banco do CapCut oferecem material visual de alta qualidade, gratuitamente. Para produtos físicos, você usa as imagens e vídeos disponibilizados pelo próprio vendedor na aba de materiais do TikTok Shop.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Edição Dinâmica e Automações</div>
+        <div class="nl-text">O CapCut possui templates e automações que permitem criar vídeos de alta qualidade em minutos. Cortes automáticos no ritmo da música, legendas animadas e transições profissionais estão a poucos cliques de distância.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Texto na Tela como Apresentador</div>
+        <div class="nl-text">Muitos canais anônimos de sucesso utilizam apenas texto animado na tela, acompanhado por música trending, para demonstrar produtos. A câmera foca 100% no produto enquanto textos aparecem explicando os benefícios.</div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="reveal visible">
+    <div class="tip-box">
+      <div class="tb-label">💡 Dica Profissional</div>
+      <div class="tb-content">Nichos que funcionam excepcionalmente bem para o Método Dark: <strong>gadgets tecnológicos curiosos, produtos de organização doméstica, itens de cozinha inovadores, produtos pet surpreendentes e acessórios automotivos.</strong> Esses conteúdos têm alta taxa de compartilhamento, o que turboalimenta o algoritmo.</div>
+    </div>
+  </div>
+
+  <!-- Tabela comparativa -->
+  <div class="reveal visible">
+    <table class="compare-table">
+      <thead>
+        <tr>
+          <th>Critério</th>
+          <th>Método Autoridade</th>
+          <th>Método Dark / IA</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Presença</td><td>Aparece na câmera (rosto visível)</td><td>Não aparece (anônimo)</td></tr>
+        <tr><td>Marca</td><td>Constrói marca pessoal forte</td><td>Constrói ativo anônimo escalável</td></tr>
+        <tr><td>Conversão</td><td>Maior confiança e conversão</td><td>Escalável com múltiplos canais</td></tr>
+        <tr><td>Entrada</td><td>Requer mais coragem inicial</td><td>Exige domínio de ferramentas de IA</td></tr>
+        <tr><td>Operação</td><td>Exige consistência de presença</td><td>Pode automatizar grande parte do processo</td></tr>
+        <tr><td>Escala</td><td>Dificuldade de escalar (você é o ativo)</td><td>Pode criar vários canais Dark simultaneamente</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Crescimento rápido -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Estratégias de Crescimento Rápido</div>
+    <p class="section-desc">Independentemente do caminho escolhido, existem práticas que aceleram o crescimento de qualquer conta no TikTok. Aplique-as desde o primeiro dia:</p>
+  </div>
+
+  <ol class="num-list reveal visible">
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">1 Vídeo por Dia nos Primeiros 30 Dias</div>
+        <div class="nl-text">O algoritmo do TikTok favorece contas que alimentam a plataforma com conteúdo constante. Quantidade com qualidade é a chave.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">3 a 5 Hashtags Relevantes por Vídeo</div>
+        <div class="nl-text">Misture hashtags grandes (#tiktokshop, #review, #unboxing) com hashtags de nicho (#gadgetdecozinha, #organizacaocasa). Nunca use mais de 7 hashtags — isso dilui a distribuição.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Responda Perguntas Reais do Seu Nicho</div>
+        <div class="nl-text">Pesquise no próprio TikTok por palavras do seu nicho e veja quais buscas aparecem automaticamente. Isso revela o que o público quer saber.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Comentários Estratégicos em Virais do Nicho</div>
+        <div class="nl-text">Faça comentários genuínos e inteligentes em vídeos virais do seu nicho. Seu perfil ganha visibilidade orgânica quando seu comentário recebe curtidas dentro de um vídeo com milhões de views.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Duetos e Stitches com Conteúdo Popular</div>
+        <div class="nl-text">Esta é uma das táticas mais subestimadas para crescimento rápido — você pega carona na audiência de vídeos que já estão sendo distribuídos em massa pelo algoritmo.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Analise e Replique os Seus Melhores Vídeos</div>
+        <div class="nl-text">Analise seus 3 primeiros vídeos que tiverem melhor desempenho e crie variações do mesmo conteúdo. O algoritmo já mostrou o que funciona — explore esse aprendizado.</div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="reveal visible">
+    <div class="highlight-box">
+      <div class="hb-label">✅ Resultado Esperado</div>
+      <div class="hb-content">Com publicação diária e as táticas acima, perfis no estilo Dark costumam atingir os requisitos mínimos de seguidores em <strong>30 a 60 dias.</strong> Perfis de Autoridade, quando o criador tem boa comunicação, podem alcançar resultados ainda mais rápidos, por vezes em <strong>15 a 20 dias.</strong></div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CAPÍTULO 2
+════════════════════════════════════════ -->
+<div class="dark-section">
+  <div class="chapter-header reveal visible">
+    <div class="ch-big-num">02</div>
+    <div class="ch-header-text">
+      <div class="ch-header-tag">Capítulo 2</div>
+      <div class="ch-header-title">Configuração Técnica<br>da Conta de Afiliado</div>
+    </div>
+  </div>
+
+  <div class="section-wrap">
+    <div class="reveal visible">
+      <div class="prose-wide">
+        <p>Uma vez que seu perfil atinge os requisitos mínimos da plataforma, é hora de dar o passo mais importante: <strong>ativar e configurar sua conta de afiliado no TikTok Shop.</strong> Este capítulo vai te guiar por cada etapa do processo técnico, desde o cadastro dos documentos até a otimização visual do seu perfil para máxima conversão.</p></div>
+      </div>
+
+      <div class="section-tag" style="margin-top:56px;">Passo a Passo: Ativando Sua Conta de Afiliado</div>
+    </div>
+
+    <ol class="num-list reveal visible">
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Acesso ao TikTok Shop Seller Center</div>
+          <div class="nl-text">Acesse o endereço <strong>shop.tiktok.com</strong> no navegador do seu computador. Na tela inicial, selecione a opção <em>Registre-se como Afiliado (Affiliate Creator).</em> Você pode utilizar sua conta do TikTok já existente para fazer o login, o que simplifica o processo e já associa automaticamente seus dados de criador.</div>
+        </div>
+      </li>
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Vinculação dos Documentos Necessários</div>
+          <div class="nl-text">Para poder receber comissões, o TikTok Shop exige a verificação da sua identidade. <strong>CPF válido e ativo</strong> (documento principal para identificação fiscal) · <strong>RG ou CNH</strong> (foto da frente e verso + selfie com documento) · <strong>Dados bancários em seu nome</strong> (Nubank, Inter e PicPay são aceitos) · <strong>E-mail ativo</strong> para comunicações importantes.</div>
+        </div>
+      </li>
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Escolhendo as Categorias de Produtos</div>
+          <div class="nl-text">Uma das decisões mais importantes da sua carreira como afiliado. A tentação é se cadastrar em todas as categorias, mas a estratégia mais eficaz é o oposto: especialização. Escolha 1 categoria principal e domine. Só depois de ter consistência e comissões regulares, expanda para categorias correlatas.</div>
+        </div>
+      </li>
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Configurando Comissões e Aprovação de Produtos</div>
+          <div class="nl-text">Após ativar a conta de afiliado, você terá acesso ao painel onde poderá navegar pelos produtos disponíveis. Alguns têm taxa de comissão pré-definida; outros permitem negociação direta. Para um produto aparecer nos seus vídeos com link de compra, você precisa adicioná-lo à sua vitrine de afiliado.</div>
+        </div>
+      </li>
+    </ol>
+
+    <div class="reveal visible">
+      <div class="warning-box">
+        <div class="wb-label">⚠️ Atenção</div>
+        <div class="wb-content">Nunca use documentos de terceiros ou tente cadastrar dados inconsistentes. O TikTok possui verificação rigorosa e contas com inconsistências podem ser <strong>suspensas permanentemente</strong> antes mesmo de gerarem a primeira comissão.</div>
+      </div>
+    </div>
+
+    <!-- Categorias -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Categorias Mais Lucrativas no TikTok Shop</div>
+      <p class="section-desc">As categorias com melhor desempenho para afiliados em termos de volume de vendas, ticket médio e taxa de comissão:</p>
+    </div>
+
+    <div class="cat-grid reveal visible">
+      <div class="cat-card">
+        <div class="cat-emoji">💄</div>
+        <div class="cat-name">Beleza &amp; Skincare</div>
+        <div class="cat-comm">15% a 30% comissão</div>
+        <div class="cat-desc">Altíssimo volume, público fiel, tendências constantes</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">🏠</div>
+        <div class="cat-name">Casa &amp; Organização</div>
+        <div class="cat-comm">produtos virais</div>
+        <div class="cat-desc">Fácil demonstração em vídeo, ticket médio bom</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">💪</div>
+        <div class="cat-name">Fitness &amp; Saúde</div>
+        <div class="cat-comm">alta frequência</div>
+        <div class="cat-desc">Público motivado, grande variedade de produtos</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">⚡</div>
+        <div class="cat-name">Eletrônicos &amp; Gadgets</div>
+        <div class="cat-comm">tickets mais altos</div>
+        <div class="cat-desc">Excelente para reviews, público masculino e feminino</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">👗</div>
+        <div class="cat-name">Moda &amp; Acessórios</div>
+        <div class="cat-comm">alto volume</div>
+        <div class="cat-desc">Público jovem, tendências trocam rapidamente</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">🐾</div>
+        <div class="cat-name">Pet Shop</div>
+        <div class="cat-comm">engajamento máximo</div>
+        <div class="cat-desc">Público extremamente engajado, alto compartilhamento</div>
+      </div>
+      <div class="cat-card">
+        <div class="cat-emoji">🍳</div>
+        <div class="cat-name">Cozinha &amp; Utensílios</div>
+        <div class="cat-comm">viral por natureza</div>
+        <div class="cat-desc">Produtos virais por excelência, facilidade de demonstração</div>
+      </div>
+      <div class="cat-card" style="background: var(--pink); border-color: var(--pink);">
+        <div class="cat-emoji">🎯</div>
+        <div class="cat-name" style="color:var(--black);">Sua Escolha</div>
+        <div class="cat-comm" style="color:rgba(0,0,0,0.7);">domine 1 nicho primeiro</div>
+        <div class="cat-desc" style="color:rgba(0,0,0,0.65);">Especialização &gt; generalismo. Sempre.</div>
+      </div>
+    </div>
+
+    <!-- Perfil para conversão -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Otimizando Seu Perfil para Conversão Máxima</div>
+      <p class="section-desc">Seu perfil no TikTok é sua vitrine. Antes de qualquer usuário clicar no link de um produto, ele passa pelo seu perfil — e em menos de 3 segundos decide se vai confiar em você ou não.</p>
+    </div>
+
+    <div class="promote-grid reveal visible">
+      <div class="promote-card">
+        <div class="pc-title">A Foto de Perfil Ideal</div>
+        <div class="pc-text">Para perfis de <strong>Autoridade:</strong> foto com rosto confiante e sorridente, boa iluminação e fundo limpo (branco, bege ou levemente desfocado). Evite fotos com óculos escuros, filtros exagerados ou fotos em grupo.<br><br>Para perfis <strong>Dark:</strong> utilize um logo ou ícone que represente o nicho — um gadget estilizado, um ícone de estrela de review, um emoji marcante.</div>
+      </div>
+      <div class="promote-card">
+        <div class="pc-title">O Link na Bio + Vídeos Fixados</div>
+        <div class="pc-text">Assim que você ativar a conta de afiliado, o TikTok disponibiliza o botão direto para sua vitrine de produtos. Certifique-se de que este botão está ativo e visível.<br><br>O TikTok permite fixar até <strong>3 vídeos no topo do perfil.</strong> Use esse espaço para exibir seus vídeos com melhor desempenho ou um "trailer" do canal que explica o que você faz em 30 segundos.</div>
+      </div>
+    </div>
+
+    <div class="reveal visible">
+      <div class="highlight-box">
+        <div class="hb-label">📌 Fórmula de Bio que Converte</div>
+        <div class="hb-content">
+          <strong>Linha 1 — O QUE VOCÊ FAZ:</strong> Ex: "Reviews honestos de gadgets 🔍"<br>
+          <strong>Linha 2 — PARA QUEM:</strong> Ex: "Pra quem compra melhor gastando menos 💰"<br>
+          <strong>Linha 3 — CHAMADA PARA AÇÃO:</strong> Ex: "⬇️ Minha vitrine de produtos favoritos"
+        </div>
+      </div>
+
+      <div class="highlight-box">
+        <div class="hb-label">✅ Resultado Esperado</div>
+        <div class="hb-content">Um perfil bem otimizado aumenta em até <strong>40% a taxa de conversão</strong> dos seus vídeos. Usuários que chegam ao seu perfil e encontram consistência visual e uma bio clara têm muito mais probabilidade de clicar na vitrine e finalizar uma compra.</div>
+      </div>
+    </div>
+  </div>
+
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CAPÍTULO 3
+════════════════════════════════════════ -->
+<div class="chapter-header reveal visible">
+  <div class="ch-big-num">03</div>
+  <div class="ch-header-text">
+    <div class="ch-header-tag">Capítulo 3</div>
+    <div class="ch-header-title">Obtenção de Produtos<br>e Criação de Conteúdo</div>
+  </div>
+</div>
+
+<div class="section-wrap">
+  <div class="reveal visible">
+    <div class="prose-wide">
+      <p>Você já tem o perfil configurado e as categorias escolhidas. Agora vem a pergunta que mais aflige quem está começando: <strong>Como faço para ter produtos para gravar sem gastar muito dinheiro?</strong> A resposta está em duas estratégias que se complementam e que, juntas, constroem um fluxo contínuo de produtos para revisar.</p>
+    </div>
+  </div>
+
+  <!-- Estratégia 1 -->
+  <div class="strategy-card reveal visible" style="margin-top:40px;">
+    <div class="strategy-title"><span class="s-badge">Estratégia 1</span> Compra Inteligente de Produtos Tendência</div>
+    <div class="strategy-body">
+      <p>No início da sua jornada, você vai precisar investir uma quantia pequena — mas inteligente — para adquirir produtos físicos para gravar. A palavra-chave aqui é <strong>inteligente.</strong> Não saia comprando qualquer coisa; compre o que está viralizando.</p>
+
+      <p><strong>Como encontrar produtos em tendência:</strong></p>
+      <ul>
+        <li><strong>TikTok Shop — "Produtos em Alta":</strong> Esta seção mostra os itens com maior crescimento de vendas nas últimas 24 a 48 horas. Este é o seu guia de compras.</li>
+        <li><strong>TikTok Creative Center (ads.tiktok.com/creative-center):</strong> Mostra os produtos mais vendidos e os vídeos com melhor desempenho por região e categoria.</li>
+        <li><strong>Aba "Explorar" do TikTok:</strong> Pesquise por hashtags como #acheinotiktok, #tiktokshopreview, #testandoprodutos. Os vídeos com mais engajamento revelam o que está funcionando.</li>
+        <li><strong>Amazon Best Sellers:</strong> Os produtos mais vendidos na Amazon hoje costumam aparecer no TikTok Shop em 2 a 4 semanas. Antecipe a tendência.</li>
+        <li><strong>AliExpress Trending:</strong> Identifique produtos asiáticos que estão viralizando globalmente antes de chegarem ao mercado brasileiro.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="reveal visible">
+    <div class="section-tag" style="margin-top:40px;">Critérios para Comprar um Produto para Review</div>
+  </div>
+
+  <table class="data-table reveal visible">
+    <thead>
+      <tr>
+        <th>Critério</th>
+        <th>Por quê importa</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Preço de compra abaixo de R$80</td><td>Invista pouco no início. Produtos de baixo ticket têm alto volume de vendas no TikTok Shop, e você recupera o investimento rapidamente.</td></tr>
+      <tr><td>Visualmente interessante</td><td>O TikTok é uma plataforma visual. Prefira itens que têm algum elemento surpresa — uma funcionalidade inesperada, um design diferenciado, uma transformação visível.</td></tr>
+      <tr><td>Avaliação de ao menos 4,3 estrelas</td><td>Não grave produtos ruins. Seu canal está associado à qualidade daquilo que você indica. Um produto com muitas reclamações vai gerar comentários negativos e prejudicar sua reputação.</td></tr>
+      <tr><td>Taxa de comissão acima de 10%</td><td>Calcule antes de comprar. Se o produto custa R$50 e a comissão é de 15%, cada venda gera R$7,50. Você precisa de menos de 11 vendas para recuperar o investimento.</td></tr>
+    </tbody>
+  </table>
+
+  <div class="reveal visible">
+    <div class="tip-box">
+      <div class="tb-label">💡 Dica Profissional — Estratégia da Cesta de Compras</div>
+      <div class="tb-content">Compre <strong>3 produtos de baixo custo do mesmo nicho de uma vez.</strong> Isso já garante conteúdo para 3 a 6 vídeos (unboxing + review de cada) e deixa você com material para uma semana inteira de publicações sem precisar sair comprando todo dia.</div>
+    </div>
+  </div>
+
+  <!-- Estratégia 2 -->
+  <div class="strategy-card reveal visible" style="margin-top:48px;">
+    <div class="strategy-title"><span class="s-badge">Estratégia 2</span> Solicitando Amostras Grátis aos Vendedores</div>
+    <div class="strategy-body">
+      <p>Esta é a estratégia mais poderosa — e mais subutilizada — por afiliados iniciantes. <strong>Você pode receber produtos 100% grátis para fazer review.</strong> Isso existe e é totalmente legítimo dentro do TikTok Shop.</p>
+      <p>Vendedores na plataforma têm a opção de enviar amostras gratuitas para criadores de conteúdo em troca de vídeos de divulgação. Para eles, é uma estratégia de marketing de baixo custo. Para você, é produto gratuito para gravar.</p>
+    </div>
+  </div>
+
+  <div class="reveal visible">
+    <div class="script-box" data-label="📩 Modelo de Mensagem para Solicitar Amostra">
+      <span class="sc-action">Olá, tudo bem? Sou criador de conteúdo especializado em [NICHO] no TikTok, com foco em reviews detalhados que geram vendas reais.</span>
+
+      <br><br>
+      <span class="sc-note">// Demonstre conhecimento do produto</span>
+      <br>
+      <span class="sc-action">Vi que seu produto [NOME DO PRODUTO] tem ótimas avaliações e acredito que ele se encaixa perfeitamente com o perfil do meu público, que são [DESCREVA SEU PÚBLICO: ex: pessoas que buscam organização doméstica prática].</span>
+
+      <br><br>
+      <span class="sc-note">// Ofereça valor claro</span>
+      <br>
+      <span class="sc-action">Gostaria de propor uma parceria: você me envia uma amostra e eu produzo 1 vídeo de review completo, com demonstração das funcionalidades e link de compra direcionando para sua loja.</span>
+
+      <br><br>
+      <span class="sc-note">// Apresente métricas (mesmo que pequenas)</span>
+      <br>
+      <span class="sc-action">Minha taxa de conversão média é de [X]% e minha vitrine tem [X] seguidores ativos. Posso te enviar meu portfólio de vídeos para avaliar.</span>
+
+      <br><br>
+      <span class="sc-action">Aguardo seu retorno!</span>
+    </div>
+  </div>
+
+  <div class="reveal visible">
+    <div class="warning-box">
+      <div class="wb-label">⚠️ Atenção</div>
+      <div class="wb-content">Nunca peça amostras de produtos de múltiplos vendedores ao mesmo tempo sem ter capacidade de honrar com os vídeos prometidos. <strong>Sua reputação na plataforma vale ouro,</strong> e vendedores se comunicam entre si.</div>
+    </div>
+  </div>
+
+  <!-- Formatos de Conteúdo -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Os Dois Formatos Essenciais de Conteúdo</div>
+    <p class="section-desc">Ter o produto em mãos é apenas o começo. A forma como você grava e apresenta esse produto é o que vai determinar se o vídeo tem 500 ou 5 milhões de visualizações.</p>
+  </div>
+
+  <div class="reveal visible">
+    <div class="script-box" data-label="🎬 Roteiro Padrão — Review com Presença (45 a 60 segundos)">
+      <span class="sc-time">0–3s (GANCHO):</span>
+      <span class="sc-action"> Mostre o produto sendo usado de forma surpreendente ou diga: "Esse produto mudou minha rotina e eu não sabia que precisava dele até testar."</span>
+      <br><br>
+      <span class="sc-time">4–15s (CONTEXTO):</span>
+      <span class="sc-action"> "Chegou essa semana pelo TikTok Shop, não estava esperando muito mas olha..." + Unboxing rápido.</span>
+      <br><br>
+      <span class="sc-time">16–35s (DEMONSTRAÇÃO):</span>
+      <span class="sc-action"> Mostre 3 funcionalidades em sequência, reagindo genuinamente. Use frases como "Gente, sério?" ou "Eu não acredito que isso funciona assim."</span>
+      <br><br>
+      <span class="sc-time">36–50s (JULGAMENTO):</span>
+      <span class="sc-action"> "No geral, [AVALIAÇÃO HONESTA]. O preço está absurdo pelo que entrega."</span>
+      <br><br>
+      <span class="sc-time">51–60s (CTA):</span>
+      <span class="sc-action"> "Link está aqui em baixo, tô deixando na vitrine também. Vale demais."</span>
+    </div>
+
+    <div class="script-box" data-label="🎬 Roteiro Padrão — Review de Mãos / Hands-Only (30 a 45 segundos)" style="margin-top:24px;">
+      <span class="sc-time">0–3s (GANCHO VISUAL):</span>
+      <span class="sc-action"> Close no produto fechado ou embalado. Texto na tela: "Esse produto chegou do TikTok Shop e eu precisei testar AGORA."</span>
+      <br><br>
+      <span class="sc-time">4–20s (DEMONSTRAÇÃO EM SEQUÊNCIA):</span>
+      <span class="sc-action"> Mão 1 — Abre a embalagem | Mão 2 — Mostra o produto inteiro | Mão 3 — Demonstra função 1 | Mão 4 — Demonstra função 2 | Mão 5 — Mostra detalhe de qualidade.</span>
+      <br><br>
+      <span class="sc-time">21–35s (TEXTO NA TELA):</span>
+      <span class="sc-action"> "Preço: [R$XX] | Entrega: [X dias] | Vale muito? SIM ✅"</span>
+      <br><br>
+      <span class="sc-time">36–45s (CTA):</span>
+      <span class="sc-action"> Texto aparece: "Link de compra ⬇️" + Seta animada apontando para baixo.</span>
+    </div>
+  </div>
+
+  <div class="reveal visible">
+    <div class="highlight-box">
+      <div class="hb-label">✅ Resultado Esperado</div>
+      <div class="hb-content">Canais que alternam entre os dois formatos — um dia com presença, outro de mãos — têm desempenho <strong>35% superior em média.</strong> A variação mantém o feed interessante e atinge diferentes perfis de espectadores dentro do mesmo público.</div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CAPÍTULO 4
+════════════════════════════════════════ -->
+<div class="dark-section">
+  <div class="chapter-header reveal visible">
+    <div class="ch-big-num">04</div>
+    <div class="ch-header-text">
+      <div class="ch-header-tag">Capítulo 4</div>
+      <div class="ch-header-title">Pós-Produção e<br>Estética dos Vídeos</div>
+    </div>
+  </div>
+
+  <div class="section-wrap">
+    <div class="reveal visible">
+      <div class="prose-wide">
+        <p>A diferença entre um vídeo que para de crescer em 200 visualizações e um que explode para 2 milhões está, em boa parte, na pós-produção. Não estamos falando de efeitos cinematográficos ou de horas de edição. Estamos falando de <strong>técnicas simples e replicáveis</strong> que fazem o algoritmo empurrar seu conteúdo — e que fazem o espectador ficar até o final.</p>
+      </div>
+    </div>
+
+    <!-- Hook -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">A Regra dos 3 Primeiros Segundos: O Hook</div>
+      <p class="section-desc">O algoritmo do TikTok mede o Watch Time. Se as pessoas param de assistir nos primeiros 2 segundos, o vídeo é enterrado. Se assistem até o final — ou assistem mais de uma vez —, o vídeo é disparado para audiências cada vez maiores.</p>
+    </div>
+
+    <div class="hook-grid reveal visible">
+      <div class="hook-card">
+        <div class="hook-type">Tipo 01</div>
+        <div class="hook-title">Hook de Surpresa Visual</div>
+        <div class="hook-text">O produto fazendo algo inesperado logo no primeiro frame. A surpresa visual paralisa o dedo do espectador.</div>
+        <div class="hook-example">Ex: um aspirador minúsculo sugando uma pilha de migalhas em menos de 5 segundos.</div>
+      </div>
+      <div class="hook-card">
+        <div class="hook-type">Tipo 02</div>
+        <div class="hook-title">Hook de Afirmação Polêmica</div>
+        <div class="hook-text">Uma afirmação que provoca curiosidade imediata e força o espectador a assistir para descobrir o desfecho.</div>
+        <div class="hook-example">Ex: "Esse produto acabou com 3 gadgets da minha cozinha." / "Não acredito que isso custa menos de R$50."</div>
+      </div>
+      <div class="hook-card">
+        <div class="hook-type">Tipo 03</div>
+        <div class="hook-title">Hook de Movimento Rápido</div>
+        <div class="hook-text">Corte direto para a ação. Nada de introdução longa. O espectador vê imediatamente o produto em uso, e só depois vem o contexto.</div>
+        <div class="hook-example">Sem introdução — começa com o produto sendo usado no primeiro frame.</div>
+      </div>
+      <div class="hook-card">
+        <div class="hook-type">Tipo 04</div>
+        <div class="hook-title">Hook de Texto Provocativo</div>
+        <div class="hook-text">O texto aparece no primeiro frame com uma afirmação que força o espectador a continuar assistindo para descobrir o desfecho.</div>
+        <div class="hook-example">Ex: "Quase não fiz esse vídeo, mas o resultado me surpreendeu demais."</div>
+      </div>
+    </div>
+
+    <div class="reveal visible">
+      <div class="tip-box">
+        <div class="tb-label">💡 Dica Profissional</div>
+        <div class="tb-content">Crie uma lista de <strong>10 hooks e reveze entre eles.</strong> Depois de 30 dias, analise suas métricas e identifique quais geraram mais retenção. Dobre a aposta nos que funcionaram.</div>
+      </div>
+    </div>
+
+    <!-- Sons -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Músicas: Trending Sounds e Licença Comercial</div>
+      <p class="section-desc">A música certa pode fazer um vídeo mediano se tornar viral. A música errada pode fazer um vídeo excelente perder o alcance por problemas de direitos autorais.</p>
+    </div>
+
+    <ol class="num-list reveal visible">
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">TikTok Creative Center</div>
+          <div class="nl-text">Acesse <strong>ads.tiktok.com/creative-center</strong> → seção "Sounds" → filtre por Brasil e últimos 7 dias. Você verá em tempo real os sons com maior crescimento. Use sons marcados com a tag "Comercial" ou "Free to Use".</div>
+        </div>
+      </li>
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Aba "Sons" Durante a Edição no TikTok</div>
+          <div class="nl-text">Ao editar um vídeo, clique em "Sons" e depois em "Trending". O próprio aplicativo lista os sons mais usados no momento, e todos disponíveis ali são automaticamente licenciados para uso na plataforma.</div>
+        </div>
+      </li>
+      <li>
+        <div class="nl-body">
+          <div class="nl-title">Biblioteca de Sons do CapCut</div>
+          <div class="nl-text">O CapCut tem uma biblioteca integrada com trilhas livres de direitos autorais. Muitos sons do CapCut que são tendência dentro do aplicativo funcionam igualmente bem no TikTok após a exportação.</div>
+        </div>
+      </li>
+    </ol>
+
+    <div class="reveal visible">
+      <div class="warning-box">
+        <div class="wb-label">⚠️ Atenção</div>
+        <div class="wb-content">Nunca use músicas de artistas famosos sem verificar a licença. Mesmo que a música esteja disponível na biblioteca do TikTok para uso pessoal, <strong>conteúdo comercial (com link de afiliado) pode ser derrubado</strong> se a licença não cobrir usos comerciais. Sempre priorize sons com a tag "Comercial" ativada.</div>
+      </div>
+    </div>
+
+    <!-- Edição CapCut -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Edição no CapCut: Técnicas de Alto Impacto</div>
+    </div>
+
+    <div class="promote-grid reveal visible">
+      <div class="promote-card">
+        <div class="pc-title">Cortes Secos e Ritmo Frenético</div>
+        <div class="pc-text">No TikTok, tempo morto é morte do vídeo. Cada corte deve ter uma razão. Se a imagem não está mostrando algo novo ou relevante, corta. A sequência ideal: mostrar algo → cortar → mostrar outra coisa → cortar → mostrar resultado.<br><br>Use a função <strong>"Corte Automático no Beat"</strong> para sincronizar os cortes com a batida da música. Isso cria uma experiência rítmica que aumenta o tempo de retenção de forma significativa.</div>
+      </div>
+      <div class="promote-card">
+        <div class="pc-title">Legendas Dinâmicas Obrigatórias</div>
+        <div class="pc-text">Mais de <strong>60% dos vídeos no TikTok são assistidos sem som.</strong> Legendas não são acessório — são obrigatoriedade. O CapCut possui transcrição automática com legendas animadas que gera o texto da narração em segundos.<br><br>Configure para que as legendas apareçam em fonte grande, com cor contrastante ao fundo, e com animação de entrada. Posicione o texto na área central-baixa do vídeo.</div>
+      </div>
+      <div class="promote-card">
+        <div class="pc-title">Zoom Automático e Keyframes</div>
+        <div class="pc-text">O efeito de zoom automático, aplicado em momentos chave do vídeo (como quando o produto revela uma funcionalidade surpreendente), cria um micro-momento de ênfase que direciona a atenção do espectador exatamente para onde você quer.<br><br>No CapCut, está na seção de <strong>"Keyframe"</strong> ou pode ser aplicado com o efeito "Push In".</div>
+      </div>
+      <div class="promote-card">
+        <div class="pc-title">Templates e Automações</div>
+        <div class="pc-text">O CapCut possui templates prontos otimizados para conteúdo de review de produto. Use-os como ponto de partida e personalize com suas cores e fonte de identidade.<br><br>Templates de unboxing, reveal de produto e comparativo já foram validados por milhares de criadores — <strong>não reinvente a roda no início.</strong> Adapte o que funciona.</div>
+      </div>
+    </div>
+
+    <!-- Estrutura visual -->
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Estrutura Visual Ideal de um Vídeo de Review</div>
+    </div>
+
+    <table class="vstruct-table reveal visible">
+      <thead>
+        <tr>
+          <th>Tempo</th>
+          <th>Elemento</th>
+          <th>Objetivo</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>0–3s</td><td>Hook</td><td>Visual ou texto impactante na tela — prende imediatamente</td></tr>
+        <tr><td>4–8s</td><td>Apresentação</td><td>Nome + preço do produto na tela — contexto rápido</td></tr>
+        <tr><td>9–25s</td><td>Demonstração</td><td>3 a 4 cortes rápidos das funcionalidades — valor concreto</td></tr>
+        <tr><td>26–35s</td><td>Momento WOW</td><td>O destaque que vai ser compartilhado — o pico emocional</td></tr>
+        <tr><td>36–45s</td><td>Veredicto</td><td>Legenda com avaliação + estrelas ou texto — decisão de compra</td></tr>
+        <tr><td>46–55s</td><td>CTA</td><td>"Link aqui embaixo" + seta ou sticker de compra — conversão</td></tr>
+      </tbody>
+    </table>
+
+    <div class="reveal visible">
+      <div class="highlight-box">
+        <div class="hb-label">✅ Resultado Esperado</div>
+        <div class="hb-content">Vídeos que seguem esta estrutura consistentemente têm <strong>taxa de watch time acima de 55%,</strong> o que é o sinal que o algoritmo precisa para escalar a distribuição. A cada 10 vídeos publicados nesta estrutura, espere que ao menos <strong>2 a 3 performem excepcionalmente bem.</strong></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CAPÍTULO 5
+════════════════════════════════════════ -->
+<div class="chapter-header reveal visible">
+  <div class="ch-big-num">05</div>
+  <div class="ch-header-text">
+    <div class="ch-header-tag">Capítulo 5</div>
+    <div class="ch-header-title">Mentalidade de Negócio<br>e Gestão Financeira</div>
+  </div>
+</div>
+
+<div class="section-wrap">
+  <div class="reveal visible">
+    <div class="prose-wide">
+      <p>Chegamos ao capítulo que <strong>separa os criadores que ficam eternamente estagnados dos que constroem verdadeiras máquinas de geração de renda.</strong> Saber criar conteúdo é essencial — mas saber gerir o dinheiro que esse conteúdo gera é o que transforma um hobby lucrativo em um negócio escalável e sustentável.</p>
+    </div>
+  </div>
+
+  <!-- Ciclo financeiro -->
+  <div class="reveal visible" style="margin-top:48px;">
+    <div class="section-tag">Entendendo as Comissões: Como e Quando Você Recebe</div>
+    <div class="strategy-card" style="margin-top:24px;">
+      <div class="strategy-body">
+        <p>O TikTok Shop paga comissões com um período de carência após a confirmação da entrega do produto pelo cliente. Isso significa que você <strong>não recebe no dia da venda,</strong> mas alguns dias após o comprador confirmar o recebimento.</p>
+        <p>O ciclo financeiro funciona assim: <strong>venda confirmada → período de carência (geralmente 7 a 15 dias após entrega) → valor creditado no painel → saque para conta bancária disponível dentro de 1 a 3 dias úteis.</strong> Entender esse fluxo evita ansiedade e permite planejamento financeiro adequado.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Regra dos 3 Terços -->
+<section class="thirds-section">
+  <div class="thirds-inner">
+    <h2 class="thirds-title reveal visible">A REGRA DOS<br>3 TERÇOS</h2>
+    <p style="font-size:16px;color:rgba(0,0,0,0.6);max-width:640px;line-height:1.7;margin-bottom:48px;" class="reveal visible">Uma das maiores armadilhas de quem começa a ganhar dinheiro online é gastar tudo imediatamente. Para construir uma operação escalável, adote a Regra dos 3 Terços como política financeira <strong style="color:rgba(0,0,0,0.8)">desde o primeiro centavo.</strong></p>
+    <div class="thirds-grid reveal visible">
+      <div class="third-block">
+        <div class="third-pct">1/3</div>
+        <div class="third-title">Reinvestimento no Negócio</div>
+        <div class="third-desc">Este dinheiro volta para a operação. Compra de novos produtos, melhoria de equipamentos, investimento em impulsionamento de vídeos.</div>
+      </div>
+      <div class="third-block">
+        <div class="third-pct">1/3</div>
+        <div class="third-title">Reserva de Operação</div>
+        <div class="third-desc">Guarde em conta separada para cobrir meses de menor performance, imprevistos e oportunidades de comprar produtos em quantidade para negociar melhores comissões.</div>
+      </div>
+      <div class="third-block">
+        <div class="third-pct">1/3</div>
+        <div class="third-title">Retirada Pessoal</div>
+        <div class="third-desc">Este é o dinheiro que você pode usar para si. Comece pequeno e aumente a retirada conforme o negócio crescer. Disciplina aqui é o que separa amadores de profissionais.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-wrap">
+  <!-- Reinvestimento -->
+  <div class="reveal visible">
+    <div class="section-tag">Reinvestindo para Escalar: Onde Alocar os Recursos</div>
+    <p class="section-desc">O reinvestimento inteligente é o acelerador do negócio. Cada real reinvestido corretamente multiplica sua capacidade de gerar mais comissões. Prioridades de investimento em ordem estratégica:</p>
+  </div>
+
+  <ol class="num-list reveal visible">
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Novos Produtos para Review</div>
+        <div class="nl-text">Nos primeiros 3 meses, priorize quantidade: compre mais produtos de baixo custo e produza mais vídeos. Você está comprando dados e aprendizado, não apenas conteúdo. À medida que você identifica os produtos que mais vendem, comece a negociar com vendedores para ter acesso antecipado a lançamentos ou exclusividade de promoção.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Equipamentos de Áudio e Iluminação</div>
+        <div class="nl-text"><strong>Microfone de lapela ou condensador:</strong> Um áudio limpo faz o espectador assistir mais tempo. Ruído ambiente e voz baixa são os maiores inimigos da retenção. | <strong>Ring light ou painel LED:</strong> Iluminação consistente elimina sombras e faz os produtos parecerem mais atraentes. Um ring light de R$150 a R$300 já gera resultados notáveis. | <strong>Suporte articulado para smartphone:</strong> Libera as mãos para demonstrar o produto enquanto a câmera permanece estável.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Impulsionamento com TikTok Promote</div>
+        <div class="nl-text">O recurso "Promover" do TikTok é uma das ferramentas mais poderosas do arsenal do criador. Se um vídeo já está performando bem organicamente (acima de 5.000 visualizações), impulsionar esse vídeo é adicionar gasolina em um fogo que já está pegando. <strong>Impulsionar um vídeo que não está performando organicamente é jogar dinheiro fora.</strong></div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="reveal visible">
+    <div class="tip-box">
+      <div class="tb-label">💡 Dica — Ordem de Investimento em Equipamento</div>
+      <div class="tb-content">(1) microfone de lapela → (2) ring light ou iluminação de painel → (3) suporte articulado → (4) câmera secundária para ângulo diferente. <strong>Não invista em câmera cara antes de dominar os três primeiros itens.</strong></div>
+    </div>
+  </div>
+
+  <!-- Promote eficaz -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Como Usar o Promote de Forma Eficaz</div>
+  </div>
+
+  <ol class="num-list reveal visible">
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Aguarde 24 a 48 Horas Antes de Impulsionar</div>
+        <div class="nl-text">Isso dá tempo ao algoritmo de distribuir organicamente. Só depois você tem dados suficientes para decidir se vale impulsionar.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Só Impulsione Vídeos com Alta Retenção</div>
+        <div class="nl-text">Taxa de conclusão acima de 50% (mais de metade dos espectadores assiste até o final) e com engajamento real (comentários e compartilhamentos, não apenas curtidas).</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Configure o Objetivo como "Aumentar Vendas"</div>
+        <div class="nl-text">Ao invés de "Mais Visualizações". Isso direciona o orçamento para audiências com maior propensão de compra.</div>
+      </div>
+    </li>
+    <li>
+      <div class="nl-body">
+        <div class="nl-title">Comece com Orçamentos Pequenos</div>
+        <div class="nl-text">R$20 a R$50 por vídeo para testar o ROI antes de escalar. Analise o resultado 48 horas após o início. Se o custo por clique estiver abaixo de R$1,50, escale. Se estiver acima de R$3,00, pause e revise o público-alvo.</div>
+      </div>
+    </li>
+  </ol>
+
+  <div class="reveal visible">
+    <div class="warning-box">
+      <div class="wb-label">⚠️ Atenção</div>
+      <div class="wb-content">Nunca impulsione todos os seus vídeos ao mesmo tempo. Isso dispersa o orçamento e gera dados insuficientes para análise. <strong>Foque o orçamento em 1 ou 2 vídeos vencedores por semana.</strong></div>
+    </div>
+  </div>
+
+  <!-- Funil de vendas -->
+  <div class="reveal visible" style="margin-top:56px;">
+    <div class="section-tag">Transformando Seu Perfil em Uma Estrutura de Vendas</div>
+    <p class="section-desc">O objetivo final não é ter vídeos virais. É ter uma operação que gera comissões de forma previsível e crescente mês a mês. Pense no seu perfil como um funil de vendas:</p>
+  </div>
+
+  <table class="funnel-table reveal visible">
+    <thead>
+      <tr>
+        <th>Etapa do Funil</th>
+        <th>Tipo de Conteúdo e Objetivo</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Topo (Descoberta)</td><td>Vídeos virais que trazem novos seguidores → conteúdo de hook forte, trending sounds, assuntos amplos do nicho</td></tr>
+      <tr><td>Meio (Nutrição)</td><td>Reviews detalhados que educam e geram confiança → demonstração completa, comparativos, dúvidas respondidas</td></tr>
+      <tr><td>Fundo (Conversão)</td><td>CTAs claros, vitrine otimizada, produtos em destaque → o espectador convencido clica e compra</td></tr>
+      <tr><td>Retenção</td><td>Conteúdo de comunidade, resposta a comentários, novas chegadas → fideliza o seguidor e aumenta o LTV por cliente</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Roadmap -->
+<section class="roadmap-section" id="roadmap">
+  <div class="roadmap-inner">
+    <div class="reveal visible">
+      <div class="section-tag">Metas Progressivas</div>
+      <h2 class="section-title">ROADMAP<br>FINANCEIRO</h2>
+      <p class="section-desc" style="color:#666;">Criadores que seguem um plano estruturado, publicando de forma consistente e reinvestindo conforme a Regra dos 3 Terços, atingem a marca de <strong style="color:var(--pink)">R$5.000/mês</strong> em comissões em média 6 a 9 meses após iniciar. A chave é a constância — não a sorte.</p>
+    </div>
+    <div class="roadmap reveal visible">
+      <div class="roadmap-phase">
+        <div class="phase-dot"></div>
+        <div class="phase-period">Mês 1 — 2</div>
+        <div class="phase-target">R$50–300</div>
+        <div class="phase-label">Foco total em crescimento. Meta: 1.000+ seguidores. Investimento: até R$300 em produtos. Primeiras comissões chegando.</div>
+      </div>
+      <div class="roadmap-phase">
+        <div class="phase-dot"></div>
+        <div class="phase-period">Mês 3 — 4</div>
+        <div class="phase-target">R$500–1.5K</div>
+        <div class="phase-label">Escalar conteúdo. Meta: 5.000+ seguidores. Início das solicitações de amostras. Operação tomando forma.</div>
+      </div>
+      <div class="roadmap-phase">
+        <div class="phase-dot"></div>
+        <div class="phase-period">Mês 5 — 6</div>
+        <div class="phase-target">R$1.5–4K</div>
+        <div class="phase-label">Otimizar e impulsionar. Meta: 10.000+ seguidores. Primeiro orçamento de Promote. Parcerias com vendedores.</div>
+      </div>
+      <div class="roadmap-phase">
+        <div class="phase-dot"></div>
+        <div class="phase-period">Mês 7 — 12</div>
+        <div class="phase-target">R$4–15K+</div>
+        <div class="phase-label">Escala plena. Múltiplos produtos em vitrine, parcerias exclusivas, Promote regular com ROI positivo.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ══════════════════════════════════════
+     CONCLUSÃO + CHECKLIST
+════════════════════════════════════════ -->
+<section class="conclusion-section">
+  <div class="conclusion-inner">
+    <div class="reveal visible">
+      <div class="section-tag">Conclusão e Próximos Passos</div>
+      <h2 class="section-title">AGORA<br>EXECUTE.</h2>
+    </div>
+
+    <div class="reveal visible" style="margin-top:40px;">
+      <div class="prose">
+        <p>Você chegou ao final deste guia com um mapa completo nas mãos. Não um mapa cheio de promessas vazias, mas um roteiro real, baseado em estratégias que funcionam e que milhares de criadores estão usando agora mesmo para transformar smartphones em fontes de renda expressivas.</p>
+        <p>O TikTok Shop é, neste momento, <strong>uma das maiores oportunidades de geração de renda online já vistas.</strong> A plataforma está em fase de expansão agressiva no Brasil, os vendedores estão dispostos a pagar comissões generosas para criadores que entregam resultado, e o algoritmo ainda está recompensando novos criadores com distribuição orgânica abundante. Esta janela não ficará aberta para sempre.</p>
+        <p>O que você fará com este conhecimento nas próximas 24 horas determinará se você vai apenas ler mais um ebook ou se vai de fato começar a construir algo concreto. <strong>A diferença entre quem tem sucesso e quem não tem raramente é talento — é execução.</strong></p>
+      </div>
+    </div>
+
+    <div class="reveal visible" style="margin-top:56px;">
+      <div class="section-tag">Seu Checklist de Ação Imediata</div>
+    </div>
+
+    <ul class="checklist reveal visible">
+      <li>
+        <div class="cl-check">①</div>
+        <div class="cl-body">
+          <div class="cl-title">Hoje</div>
+          <div class="cl-text">Acesse o TikTok Creator Center e verifique se sua conta já está elegível para o Programa de Afiliados. Se não, implemente as táticas do Capítulo 1 para crescer.</div>
+        </div>
+      </li>
+      <li>
+        <div class="cl-check">②</div>
+        <div class="cl-body">
+          <div class="cl-title">Nos Próximos 3 Dias</div>
+          <div class="cl-text">Complete o cadastro no TikTok Shop Seller Center (seção afiliados), vincule seus documentos e otimize seu perfil conforme as orientações do Capítulo 2.</div>
+        </div>
+      </li>
+      <li>
+        <div class="cl-check">③</div>
+        <div class="cl-body">
+          <div class="cl-title">Nesta Semana</div>
+          <div class="cl-text">Pesquise produtos em tendência no seu nicho, compre 2 a 3 itens de baixo custo e grave seus primeiros vídeos usando os roteiros do Capítulo 3.</div>
+        </div>
+      </li>
+      <li>
+        <div class="cl-check">④</div>
+        <div class="cl-body">
+          <div class="cl-title">Nas Próximas 2 Semanas</div>
+          <div class="cl-text">Publique ao menos 10 vídeos. Use as técnicas de edição do Capítulo 4. Analise as métricas e identifique o que funciona.</div>
+        </div>
+      </li>
+      <li>
+        <div class="cl-check">⑤</div>
+        <div class="cl-body">
+          <div class="cl-title">No Primeiro Mês</div>
+          <div class="cl-text">Envie ao menos 5 mensagens de solicitação de amostras para vendedores. Comece a estrutura de gestão financeira do Capítulo 5. Implemente a Regra dos 3 Terços desde a primeira comissão.</div>
+        </div>
+      </li>
+    </ul>
+
+    <div class="reveal visible" style="margin-top:48px;">
+      <div class="highlight-box">
+        <div class="hb-label">🚀 Lembre-se</div>
+        <div class="hb-content">Cada vídeo que você publica é um ativo que trabalha por você <strong>24 horas por dia.</strong> Um review gravado hoje pode gerar comissões durante meses. Você não está trocando tempo por dinheiro — está construindo ativos digitais.<br><br><strong>Agora vai. O TikTok está esperando.</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+════════════════════════════════════════ -->
+<footer>
+  <div>
+    <div class="footer-brand">TIKTOK<span>SHOP</span></div>
+    <div class="footer-tagline" style="margin-top:8px;">Afiliado Lucrativo · Guia Completo</div>
+  </div>
+  <div style="text-align:center;font-family:&#39;Space Mono&#39;,monospace;font-size:11px;color:var(--gray);">
+    5 Capítulos &nbsp;·&nbsp; Do Zero à Escala
+  </div>
+  <div class="footer-badge">DO ZERO À ESCALA ★</div>
+</footer>
+
+<script>
+  // Custom cursor
+  const cursor = document.getElementById('cursor');
+  const ring = document.getElementById('cursorRing');
+  let mx = 0, my = 0, rx = 0, ry = 0;
+
+  document.addEventListener('mousemove', e => {
+    mx = e.clientX; my = e.clientY;
+    cursor.style.left = mx - 6 + 'px';
+    cursor.style.top = my - 6 + 'px';
+  });
+
+  function animateRing() {
+    rx += (mx - rx - 18) * 0.12;
+    ry += (my - ry - 18) * 0.12;
+    ring.style.left = rx + 'px';
+    ring.style.top = ry + 'px';
+    requestAnimationFrame(animateRing);
+  }
+  animateRing();
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), (i % 4) * 80);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  reveals.forEach(el => observer.observe(el));
+</script>
+
+
+</body></html>
